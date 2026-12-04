@@ -8,7 +8,7 @@ nav_order: 4
 
 profiles:
   - align: right
-    image: new_profile_pic.jpg
+    image: profile_pic.jpg
     content: contact.md
     image_circular: false # crops the image to make it circular
   # - align: left

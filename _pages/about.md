@@ -6,10 +6,8 @@ subtitle: CS PhD student @ <a href="https://ic.gatech.edu/" target="_blank">Scho
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: profile_pic.jpg
   image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>Me working on multi-modal egocentric hand pose data collection, 2023</p>
 
 news: true  # includes a list of news items
 latest_posts: false  # includes a list of the newest posts
